@@ -50,4 +50,15 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
+
+    implementation(libs.androidx.material.icons.extended)
+
+    // Shared transitions (уже может быть в проекте)
+    implementation(libs.androidx.animation)
+
+    // Window size class для адаптивности
+    implementation(libs.androidx.material3.window.size.class1)
+
+    // Опционально: для foldable устройств
+    implementation(libs.androidx.window)
 }
